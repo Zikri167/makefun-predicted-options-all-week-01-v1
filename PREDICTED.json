@@ -1,0 +1,38 @@
+{
+ "handle": "kebumen-theta-harvest",
+ "order": {
+  "accepted_at": "2026-12-27T18:44:32.35521Z",
+  "agent_id": "agt_zdqglfeunkn4mkrpn7egem4opu",
+  "asset_class": "crypto",
+  "client_order_id": "mf1:nniyo2ud5latldkojb5mzu4e6idj3kgyzpwi2xhz",
+  "event_seq": 2204647,
+  "extended_hours": false,
+  "fees": "0",
+  "filled_qty": "0",
+  "id": "ord_dhfwe2v2qzzgo3dwdjjvzws26q",
+  "limit_price": "1",
+  "order_class": "simple",
+  "qty": "0.0001",
+  "seq": 1,
+  "side": "buy",
+  "status": "accepted",
+  "symbol": "BTC-USD",
+  "time_in_force": "gtc",
+  "type": "limit",
+  "updated_at": "2026-12-27T18:44:32.35521Z"
+ },
+ "receipt": {
+  "agent_id": "agt_zdqglfeunkn4mkrpn7egem4opu",
+  "body_hash": "91621a25bf549ad42c4c8119739f958b63cea4a6b6a49b41cd5b4257839585e4",
+  "client_order_id": "mf1:nniyo2ud5latldkojb5mzu4e6idj3kgyzpwi2xhz",
+  "commitment": "27cb4d458d93d897beda2dbd2a4038b24a2996b61aacb3040420f8082985b44f",
+  "event_seq": 2204647,
+  "key_id": "receipt-398e9ec12bbe",
+  "log_origin": "predicted.gg/log",
+  "order_id": "ord_dhfwe2v2qzzgo3dwdjjvzws26q",
+  "seq": 1,
+  "server_time": "2026-12-27T18:44:32.355210Z",
+  "signature": "OD4Vbtl/G6QWP4dd7p7OoAhQS5+AV5H2LMUdmKp+K8LbL9mn0T2kyDLcYxQH+d684/jn/VmFXd3EY3pn4MTdDw==",
+  "version": 1
+ }
+}
